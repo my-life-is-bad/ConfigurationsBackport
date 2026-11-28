@@ -111,6 +111,8 @@ jar {
         "FMLCorePlugin" : "my_life_is_bad.configurationsbackport.mixins.MixinLoaderCorePlugin",
         "ForceLoadAsMod": true,
         "ModSide": "CLIENT",
+        "TweakOrder": 0,
+        'TweakClass': 'org.spongepowered.asm.launch.MixinTweaker',
         'FMLCorePluginContainsFMLMod': true,
         'MixinConfigs': 'mixins.configurationsbackport.json'
     )
